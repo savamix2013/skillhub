@@ -1,0 +1,10 @@
+[project]
+name = "skillhub"
+version = "0.1.0"
+description = "SkillHub — Django 5 platform"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "django~=5.0.4",
+    "python-decouple>=3.8",
+]
